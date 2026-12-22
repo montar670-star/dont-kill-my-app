@@ -1,4 +1,4 @@
----
+---adb shell /data/app/moe.shizuku.privileged.api-xvAbqSouY3zi8tN_8XWdvw==/lib/arm64/libshizuku.so
 manufacturer: 
     - oppo
 
